@@ -1,5 +1,3 @@
-Welcome to the cleanlab wiki! Please view the README.rst
-
 # FAQ
 
 ## When I `git pull`, I get a  `fatal: Not possible to fast-forward, aborting.`
