@@ -1,4 +1,10 @@
-This FAQ is only intended for queries specific to GitHub/git.  For most code related questions, see our [Documentation/Tutorials](https://docs.cleanlab.ai/), [up-to-date code FAQ](https://docs.cleanlab.ai/master/tutorials/faq.html), [Github Issues](https://github.com/cleanlab/cleanlab/issues?q=is%3Aissue+), or our [**#help** Slack Channel](https://cleanlab.ai/slack).  If your question is not answered there, please ask it as others likely have the same question!
+This FAQ is only intended for queries specific to GitHub/git.  For most code related questions, see our: 
+* [Documentation/Tutorials](https://docs.cleanlab.ai/)
+* [up-to-date code FAQ](https://docs.cleanlab.ai/master/tutorials/faq.html)
+* [Github Issues](https://github.com/cleanlab/cleanlab/issues?q=is%3Aissue+)
+* [**#help** Slack Channel](https://cleanlab.ai/slack)
+
+If your question is not answered there, please ask it as others likely have the same question!
 
 
 ## When I `git pull`, I get a  `fatal: Not possible to fast-forward, aborting.`
