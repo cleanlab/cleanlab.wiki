@@ -1,1 +1,1 @@
-For most code related questions, see our [Documentation/Tutorials](https://docs.cleanlab.ai/), [Github Issues](https://github.com/cleanlab/cleanlab/issues?q=is%3Aissue+), and our [**#help** Slack Channel](https://cleanlab.ai/slack). 
+For most code related questions, see our [Documentation/Tutorials](https://docs.cleanlab.ai/), [Github Issues](https://github.com/cleanlab/cleanlab/issues?q=is%3Aissue+), or our [**#help** Slack Channel](https://cleanlab.ai/slack). If your question is not answered there, please ask it as others likely have the same question!
