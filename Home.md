@@ -1,10 +1,12 @@
 # Ideas for Contributing to Cleanlab
 
-There are many ways you can contribute to the cleanlab library!  Here we've listed a few ideas, but feel free to propose new ideas and ask follow-up questions in our [Slack Community](https://cleanlab.ai/slack) or in [GitHub Discussions](https://github.com/cleanlab/cleanlab/discussions).
+There are many ways you can contribute to the cleanlab library!  Here are a few sources of ideas:
 
 * [Ideas for First Time Contributors](TODO) - good place to start
 * [GitHub Issues](https://github.com/cleanlab/cleanlab/issues) - particularly those tagged "good first issue" 
+* [Project Roadmap](TODO) - bigger tasks that will shape the future of Data-Centric AI
 
+Feel free to propose new ideas and ask follow-up questions in our [Slack Community](https://cleanlab.ai/slack) or in [GitHub Discussions](https://github.com/cleanlab/cleanlab/discussions).
 
 Before writing code, please read through our [Contributing](https://github.com/cleanlab/cleanlab/blob/master/CONTRIBUTING.md) and [Development](https://github.com/cleanlab/cleanlab/blob/master/DEVELOPMENT.md) guides.
 
