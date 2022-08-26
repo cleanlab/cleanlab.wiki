@@ -6,3 +6,5 @@ There are many ways you can contribute to the cleanlab library!  Here we've list
 
 ### [[Improve existing unit tests]]
 
+### [[Add more unit tests to improve code coverage]]
+
