@@ -3,3 +3,6 @@ There are many ways you can contribute to the cleanlab library!  Here we've list
 ### [[Write a BlogPost featuring cleanlab]]
 
 ### [[Add new questions/answers to FAQ]]
+
+### [[Improve existing unit tests]]
+
