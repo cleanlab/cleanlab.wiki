@@ -1,1 +1,1 @@
-Copyright 2017-2019. Curtis G. Northcutt
+Copyright © 2022, Cleanlab Inc.
