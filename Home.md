@@ -2,7 +2,7 @@
 
 There are many ways you can contribute to the cleanlab library!  Here are a few sources of ideas:
 
-* [Ideas for First Time Contributors](TODO) - good place to start
+* [Ideas for First Time Contributors](https://github.com/orgs/cleanlab/projects/8/) - good place to start
 * [GitHub Issues](https://github.com/cleanlab/cleanlab/issues) - particularly those tagged "good first issue" 
 * [Project Roadmap](TODO) - bigger tasks that will help shape the future of Data-Centric AI
 
